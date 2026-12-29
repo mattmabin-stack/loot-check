@@ -1,4 +1,4 @@
-version=3.1.0
-file=LootCheck-3.1.0.exe
-sha256=9176125a9d7290055eb5aa2ca7ff6fb5bc83d9a45c9008daa10c28b121133b82
-notes=First version with built-in updates
+version=3.2.0
+file=LootCheck-3.2.0.exe
+sha256=ce1ad9c91ea1fba15dd0e9fb73aa37e0296429457f0fda611df38db5e7fcf2aa
+notes=Full item details when you hover a slot, and a Resistances and Stats panel
