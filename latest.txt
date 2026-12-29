@@ -1,6 +1,6 @@
-version=3.3.4
-file=LootCheck-3.3.4.exe
-sha256=a49d30a149bb03e531ac04e9026568db602d461fd478fe9c421b0d1d2b65f5bd
-app=LootCheckApp-3.3.4.exe
-appsha256=b77368a034fa3bc79514484f5c96b12b7c9ee807494541274de1e4a0327fd8b8
-notes=Refresh remembers your character page
+version=3.4.0
+file=LootCheck-3.4.0.exe
+sha256=9acb80425892f031623dc669e7832b950df6a2240af5de3e54143ab11a734c06
+app=LootCheckApp-3.4.0.exe
+appsha256=0c3cfbfccd2ff0a0327a3bc1663bd31587e67fc2f4dc559805c326503c097b2b
+notes=Refresh now works straight from the game, with no website
