@@ -1,6 +1,6 @@
-version=3.6.0
-file=LootCheck-3.6.0.exe
-sha256=6a243b639ca0c6ac2202f6d9d28f0a7282e1072e8a111f62c265a225429796fc
-app=LootCheckApp-3.6.0.exe
-appsha256=473b62a2269aafd190c078e66a8cf8b7f4e3ea77eced8471c7802837822021fd
-notes=Settings is now a button, and Your Call has a white strip
+version=3.6.1
+file=LootCheck-3.6.1.exe
+sha256=63ef5cdb15d0ed306a45f44c7d385aab0019dc4282be899bce314dd19ceefee9
+app=LootCheckApp-3.6.1.exe
+appsha256=78407535c1ca2c2c228c0bc63bcd7363e6b8409862e393230ba568490e522b35
+notes=Cleaner title at the top
