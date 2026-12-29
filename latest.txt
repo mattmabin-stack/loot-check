@@ -1,4 +1,4 @@
-version=3.2.0
-file=LootCheck-3.2.0.exe
-sha256=ce1ad9c91ea1fba15dd0e9fb73aa37e0296429457f0fda611df38db5e7fcf2aa
-notes=Full item details when you hover a slot, and a Resistances and Stats panel
+version=3.3.0
+file=LootCheck-3.3.0.exe
+sha256=d7cb1e19f0b40d80b93ad9da338134690d19d72820d78bdf098d216cbcdad2df
+notes=Left side moved down, Loot page removed, and a new Refresh button
