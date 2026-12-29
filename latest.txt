@@ -1,6 +1,6 @@
-version=3.4.0
-file=LootCheck-3.4.0.exe
-sha256=9acb80425892f031623dc669e7832b950df6a2240af5de3e54143ab11a734c06
-app=LootCheckApp-3.4.0.exe
-appsha256=0c3cfbfccd2ff0a0327a3bc1663bd31587e67fc2f4dc559805c326503c097b2b
-notes=Refresh now works straight from the game, with no website
+version=3.4.1
+file=LootCheck-3.4.1.exe
+sha256=86fb072d3c4a20369f6dac1b8ef3f7ced5174a92d5b2b9711143db29e95b6159
+app=LootCheckApp-3.4.1.exe
+appsha256=5db55d58218d3b1ea2dacfc1c59a20fc2dc8fbfa3683d6f17ae390babf87c3ba
+notes=More space around the Cancel, Done and Refresh button
