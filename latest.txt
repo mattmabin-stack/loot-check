@@ -1,6 +1,6 @@
-version=3.7.0
-file=LootCheck-3.7.0.exe
-sha256=4aa00bffe30782ce52a66dc2fdfe36bf2332955d577dba78b543b4edab4076d9
-app=LootCheckApp-3.7.0.exe
-appsha256=cb4d3962bad480515c88071fea97205f8583a3b8b0b4d356f06f71cc6709f3c8
-notes=New painted icons for every item type
+version=3.8.0
+file=LootCheck-3.8.0.exe
+sha256=55fcbff9ccc9991d6249db1554c63129b40fcea664494e78691216b0ea9a6dbc
+app=LootCheckApp-3.8.0.exe
+appsha256=750665043f1bdd64403e83860056995d92d52236a78379734397ebccd3ad13d8
+notes=Refresh opens poe.ninja inside the app, and your level goes up by itself from the game's log file
