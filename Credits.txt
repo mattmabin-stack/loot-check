@@ -1,8 +1,4 @@
-Class artwork and the app icon were generated with Google Gemini.
-
-Item icon shapes come from game-icons.net (Lorc, Delapouite and contributors),
-used under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
-They were recoloured and shaded for this app.
+Class artwork, item icons and the app icon were generated with Google Gemini.
 
 Philosopher font
 Copyright 2011 The Philosopher Project Authors (https://github.com/alexeiva/philosopher)
