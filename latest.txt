@@ -1,6 +1,6 @@
-version=3.3.3
-file=LootCheck-3.3.3.exe
-sha256=2e5908752fd393e1a9b6dc38cba1b94cdc79abe6f027774904ec73d66e0da8d9
-app=LootCheckApp-3.3.3.exe
-appsha256=d56dfb447932527c03e2476bbb34d049ac1a8e48b8f1996a1710e2ae07947b02
-notes=Glowing rings show how well each piece suits your build
+version=3.3.4
+file=LootCheck-3.3.4.exe
+sha256=a49d30a149bb03e531ac04e9026568db602d461fd478fe9c421b0d1d2b65f5bd
+app=LootCheckApp-3.3.4.exe
+appsha256=b77368a034fa3bc79514484f5c96b12b7c9ee807494541274de1e4a0327fd8b8
+notes=Refresh remembers your character page
