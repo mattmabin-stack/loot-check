@@ -1,6 +1,6 @@
-version=3.6.1
-file=LootCheck-3.6.1.exe
-sha256=63ef5cdb15d0ed306a45f44c7d385aab0019dc4282be899bce314dd19ceefee9
-app=LootCheckApp-3.6.1.exe
-appsha256=78407535c1ca2c2c228c0bc63bcd7363e6b8409862e393230ba568490e522b35
-notes=Cleaner title at the top
+version=3.6.2
+file=LootCheck-3.6.2.exe
+sha256=2149218f5aa89bba3caa3fba9a76bdb5ef05aa617652f22b7d2d15b13ff83e8e
+app=LootCheckApp-3.6.2.exe
+appsha256=6cbbe3356968b3415437d87f025e53bd147adde2569ad0c7c5a12792c70b5554
+notes=The app name is now the title at the top
