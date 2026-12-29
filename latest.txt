@@ -1,4 +1,6 @@
-version=3.3.0
-file=LootCheck-3.3.0.exe
-sha256=d7cb1e19f0b40d80b93ad9da338134690d19d72820d78bdf098d216cbcdad2df
-notes=Left side moved down, Loot page removed, and a new Refresh button
+version=3.3.2
+file=LootCheck-3.3.2.exe
+sha256=43ab27ebef126153ac67c47422c2b362781e0d172f53cbff1841829ffa583aaa
+app=LootCheckApp-3.3.2.exe
+appsha256=80518e25239361893722359edd9ab9e6858a0f2767d46e1019353a95aa4a454a
+notes=Updates now work without the installer
