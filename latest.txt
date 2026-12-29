@@ -1,6 +1,6 @@
-version=3.3.2
-file=LootCheck-3.3.2.exe
-sha256=43ab27ebef126153ac67c47422c2b362781e0d172f53cbff1841829ffa583aaa
-app=LootCheckApp-3.3.2.exe
-appsha256=80518e25239361893722359edd9ab9e6858a0f2767d46e1019353a95aa4a454a
-notes=Updates now work without the installer
+version=3.3.3
+file=LootCheck-3.3.3.exe
+sha256=2e5908752fd393e1a9b6dc38cba1b94cdc79abe6f027774904ec73d66e0da8d9
+app=LootCheckApp-3.3.3.exe
+appsha256=d56dfb447932527c03e2476bbb34d049ac1a8e48b8f1996a1710e2ae07947b02
+notes=Glowing rings show how well each piece suits your build
