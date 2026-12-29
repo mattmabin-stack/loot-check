@@ -1,6 +1,6 @@
-version=3.5.0
-file=LootCheck-3.5.0.exe
-sha256=bc42fb86aab99fc86ce3e172d99d959e4ba80cdc96875428a53d6003550fe1fc
-app=LootCheckApp-3.5.0.exe
-appsha256=b78afaad1fadbc0598e3849fa444e36c80266010bf5c5e0555daca73eddbc596
-notes=Roomier layout with coloured strips behind each item
+version=3.6.0
+file=LootCheck-3.6.0.exe
+sha256=6a243b639ca0c6ac2202f6d9d28f0a7282e1072e8a111f62c265a225429796fc
+app=LootCheckApp-3.6.0.exe
+appsha256=473b62a2269aafd190c078e66a8cf8b7f4e3ea77eced8471c7802837822021fd
+notes=Settings is now a button, and Your Call has a white strip
